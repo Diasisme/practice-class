@@ -1,0 +1,18 @@
+name: Hello CI
+
+on:
+  push:
+    branches: [development]
+
+jobs:
+  halo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil code
+        uses: actions/checkout@v4
+
+      - name: Sapa dunia
+        run: echo "Halo dari Github Actions!"
+
+      - name: Lihat isi repo
+        run: ls -la
